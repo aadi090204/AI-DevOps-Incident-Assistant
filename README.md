@@ -458,5 +458,5 @@ GitHub: [aadi090204](https://github.com/aadi090204)
 ---
 
 <div align="center">
-<i>Built as a full-stack AI + DevOps portfolio project exploring log analysis, incident response, root cause analysis, and safe operational troubleshooting.</i>
+<i>Built as a full-stack AI + DevOps project exploring log analysis, incident response, root cause analysis, and safe operational troubleshooting.</i>
 </div>
