@@ -1,0 +1,31 @@
+# Environment files
+.env
+**/.env
+*.env
+
+# Python virtual environment
+venv/
+backend/venv/
+**/venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Frontend dependencies/build
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor files
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Local logs or temporary files
+*.log
+*.tmp
